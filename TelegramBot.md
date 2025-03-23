@@ -55,5 +55,5 @@ sudo nano /root/web/src/.env
 BOT_TOKEN=1234567890:ABCDEFGHIJKLMNOPQRSTUVWXYZ12345678
 ADMIN_ID=123456789
 ```
+
 **3: Сохраните файл `.env`**  
---- 
