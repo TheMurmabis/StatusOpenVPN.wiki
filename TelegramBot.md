@@ -10,6 +10,8 @@
 
 ---
 
+⚠ **Внимание!** Телеграмм бот реализует функции скрипта client.sh версии от [19.05.2025](https://github.com/GubernievS/AntiZapret-VPN/blob/8b2dfbc1b4fb13daf5a5b337b8d341ccabb303e6/setup/root/antizapret/client.sh). 
+
 ## **Шаг 1: Создание Telegram-бота через BotFather**
 
 **1. Открываем BotFather**
